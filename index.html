@@ -226,7 +226,7 @@ function render(){
             ${v.person?`<div class="who">👤 ${esc(v.person)}</div>`:``}
             ${pinned
               ? `<div class="pinrow">⏰ ${esc(new Date(st.when).toLocaleString("pl-PL",{weekday:"short",hour:"2-digit",minute:"2-digit"}))}</div>`
-              : `<div class="sent">✉️ ${L.sent}${v.emailed_date?` ${esc(shortDate(v.emailed_date))}`:``}</div>`}
+              : `<div class="sent">✉️ ${L.sent}${v.emailed_date?` ${esc(shortDate(v.emailed_date))}`:``}${v.last_booking_date?` · Booking ${esc(shortDate(v.last_booking_date))}`:``}</div>`}
           </div>
           <span class="caret" data-toggle="${v.id}">▾</span>
         </div>
