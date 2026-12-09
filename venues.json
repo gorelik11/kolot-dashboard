@@ -2976,6 +2976,74 @@
    "source": "archive"
   },
   {
+   "id": "0fd1bb4c05",
+   "name": "Białostocki Ośrodek Kultury",
+   "category_key": "domkultury",
+   "category_label": "Domy Kultury",
+   "city": "Białystok",
+   "phone": "85 746 13 11",
+   "phone_href": "+48857461311",
+   "emailed_date": "2026-12-09",
+   "last_booking_date": "2026-12-09",
+   "reply_note": "",
+   "person": "",
+   "role": "osm_dec2026 Białystok",
+   "website": "https://bok.bialystok.pl/",
+   "score": "85",
+   "source": "archive"
+  },
+  {
+   "id": "48d7f3c610",
+   "name": "Dom Kultury Śródmieście",
+   "category_key": "domkultury",
+   "category_label": "Domy Kultury",
+   "city": "Białystok",
+   "phone": "85 741 65 17",
+   "phone_href": "+48857416517",
+   "emailed_date": "2026-12-09",
+   "last_booking_date": "2026-12-09",
+   "reply_note": "",
+   "person": "",
+   "role": "osm_dec2026 Białystok",
+   "website": "https://dksrodmiescie.pl/",
+   "score": "85",
+   "source": "archive"
+  },
+  {
+   "id": "1cde91b2cc",
+   "name": "Uniwersyteckie Centrum Kultury i Nauki",
+   "category_key": "domkultury",
+   "category_label": "Domy Kultury",
+   "city": "Białystok",
+   "phone": "85 738 81 53",
+   "phone_href": "+48857388153",
+   "emailed_date": "2026-12-09",
+   "last_booking_date": "2026-12-09",
+   "reply_note": "",
+   "person": "",
+   "role": "osm_dec2026 Białystok",
+   "website": "https://uckin.uwb.edu.pl/",
+   "score": "85",
+   "source": "archive"
+  },
+  {
+   "id": "aabe6799d9",
+   "name": "Pałac Młodzieży",
+   "category_key": "domkultury",
+   "category_label": "Domy Kultury",
+   "city": "Bydgoszcz",
+   "phone": "52 321 00 81",
+   "phone_href": "+48523210081",
+   "emailed_date": "2026-12-09",
+   "last_booking_date": "2026-12-09",
+   "reply_note": "",
+   "person": "",
+   "role": "osm_dec2026 Bydgoszcz",
+   "website": "http://palac.bydgoszcz.pl/",
+   "score": "85",
+   "source": "archive"
+  },
+  {
    "id": "69af7354f9",
    "name": "Wawerskie Centrum Kultury Murowanka",
    "category_key": "independent",
@@ -3010,7 +3078,7 @@
    "source": "new"
   }
  ],
- "booking_updated_at": "2026-11-20T14:07:56.290885+00:00",
+ "booking_updated_at": "2026-12-09T17:01:01.545579+00:00",
  "legacy_history_preserved": true,
  "legacy_history_live": false
 }
